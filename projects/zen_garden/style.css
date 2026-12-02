@@ -1,7 +1,7 @@
 /*
   ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
+  Your name: Armand DeCesare
+  Your design concept (one sentence): green/plants
 
   All of your CSS goes in this file.
 */
@@ -10,7 +10,6 @@ body{
     background-color: #4c9173;  
     border: 10px #7dd87d solid;
 }
-
 #disclaimer{
     color: #7dd87d;
     font-family: "BBH Bogle", sans-serif;
@@ -18,6 +17,8 @@ body{
     font-style: normal;
     font-size: 35px;
     text-align: center;
+    border: 10px #1f6f78 solid;
+    background-color: #118a7e;
 }
 a{
     color: #5b446a;
@@ -25,3 +26,24 @@ a{
 a:hover{
     color: #906387;
 }
+ul{
+    display:flex;
+    list-style-type:none;
+    Padding:20px;
+    margin:10px;
+    justify-content: space-around;
+}
+.card-list img{
+width: 50%;
+height: auto;
+}
+.card-list{
+    filter: opacity(50%);
+    max-width: 100%;
+    display: flex;
+    justify-content:center;
+    display:flex;
+}
+.quick-link-list img{
+    margin: 20px;
+
