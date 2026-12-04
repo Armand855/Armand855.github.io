@@ -42,8 +42,37 @@ height: auto;
     max-width: 100%;
     display: flex;
     justify-content:center;
-    display:flex;
 }
 .quick-link-list img{
     margin: 20px;
+}
+#logo{
+    display:flex;
+    justify-content:center;
+    
+}
+.submenu {
+    display: none;
+}
 
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+.submenu {
+        display: none;
+    }
+
+    .menu-item:hover .submenu,
+    .menu-item:focus-within .submenu {
+            display: block;
+        }
+.hero-image{
+    width: 1400px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 17px #1f6f78 solid;
+ {
