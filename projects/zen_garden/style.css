@@ -11,7 +11,7 @@ body{
     border: 10px #7dd87d solid;
 }
 #disclaimer{
-    color: #ff0000;
+    color: #ff8a9b;
     font-family: "BBH Bogle", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -21,10 +21,10 @@ body{
     background-color: #118a7e;
 }
 a{
-    color: #f8b400;
+    color: #ffea00;
 }
 a:hover{
-    color: #f8da5b;
+    color: #fff691;
 }
 ul{
     display:flex;
