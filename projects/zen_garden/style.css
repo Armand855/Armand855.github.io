@@ -7,11 +7,11 @@
 */
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
 body{
-    background-color: #4c9173;  
+    background-color: #3baea0;  
     border: 10px #7dd87d solid;
 }
 #disclaimer{
-    color: #7dd87d;
+    color: #f07810;
     font-family: "BBH Bogle", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -21,10 +21,10 @@ body{
     background-color: #118a7e;
 }
 a{
-    color: #5b446a;
+    color: #f8da5b;
 }
 a:hover{
-    color: #906387;
+    color: #f8b400;
 }
 ul{
     display:flex;
