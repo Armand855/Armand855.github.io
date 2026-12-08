@@ -34,14 +34,20 @@ ul{
     justify-content: space-around;
 }
 .card-list img{
-width: 50%;
+width: 100%;
 height: auto;
+aspect-ratio: 4 / 4;
+object-fit: cover;
+display: block;
 }
 .card-list{
     filter: opacity(50%);
-    max-width: 100%;
-    display: flex;
-    justify-content:center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    max-width: 1746px;
+    margin: 0 auto;
+    padding: 10px;
 }
 .quick-link-list img{
     margin: 20px;
@@ -68,6 +74,19 @@ height: auto;
     .menu-item:focus-within .submenu {
             display: block;
         }
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: skyBlue;
+    list-style: none;
+    padding: 0;
+}
+.menu-item:last-child a {
+    background-color: LemonChiffon;
+    color: skyBlue;
+    border-radius: 5px;
+    padding: 8px 20px;
+}
 .hero-image{
     width: 1400px;
     height: auto;
