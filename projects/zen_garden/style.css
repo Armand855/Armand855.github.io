@@ -7,7 +7,7 @@
 */
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
 body{
-    background-color: #3baea0;  
+    background-color: #118a7e;  
     border: 10px #7dd87d solid;
 }
 #disclaimer{
@@ -18,7 +18,7 @@ body{
     font-size: 35px;
     text-align: center;
     border: 10px #1f6f78 solid;
-    background-color: #118a7e;
+    background-color: #085f63;
 }
 a{
     color: #ffea00;
